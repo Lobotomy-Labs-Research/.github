@@ -6,7 +6,7 @@
 
 You say what you want. Several agents share the work, and the result gets a second check before you see it. We are building this for people who want finished work, not a longer chat.
 
-> In development. Nothing is on sale yet, so nobody selling it is us.
+> In development. Nothing is on sale yet. If someone offers to sell it to you, it is not us.
 
 ## What we are building
 
