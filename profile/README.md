@@ -17,14 +17,6 @@ You say what you want. Several agents share the work, and the result gets a seco
 | **Local skills** | Teach a small model a repeated job once, then run it on your own device with no token fee. |
 | **VR and 3D tools** | Scanning, making and building things with your voice and hands. |
 
-## Open source you can use now
-
-- [littlebit-rs](https://github.com/Lobotomy-Labs/littlebit-rs): run small local models that say no to jobs they were not taught
-- [researcher-loop-rs](https://github.com/Lobotomy-Labs/researcher-loop-rs): research helper that shows its sources
-- [token-spend-rs](https://github.com/Lobotomy-Labs/token-spend-rs): see where your tokens and money go
-- [backup-rs](https://github.com/Lobotomy-Labs/backup-rs): back up agent profiles without copying keys
-- [license-guard-rs](https://github.com/Lobotomy-Labs/license-guard-rs): check the licences of what you build on
-
 [See all public projects](https://github.com/Lobotomy-Labs?tab=repositories)
 
 ## How we work
